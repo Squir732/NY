@@ -162,7 +162,10 @@ ctx.restore()}}
 const TX=['Satu kilau kecil mulai menyala,','…menghidupkan hangatnya perayaan.','Lembaran warna jatuh perlahan,','…menemani setiap cerita yang lewat.','Cahaya lembutnya menenangkan hati,','…merayakan langkah yang sempat tertunda.','Detik demi detik kian mendekat,','…mengantar pamit pada tahun 2026,','Angka lama perlahan melayang pergi, digantikan 2027 yang siap menyapa.','Langit pun mekar penuh cahaya—'];
  
 /* ===== alur waktu & deretan cahaya ===== */
-const D=7,TR=1.8,FORM=1.15;   // D = durasi tiap adegan (detik), FORM = detik saat animasi mulai terbentuk
+const D=8,TR=1.8,FORM=1.15;   // D = durasi tiap adegan (detik), FORM = detik saat animasi mulai terbentuk
+// const GAP = 2;
+// const FORM = 1 + GAP, TR = 4.6, D = FORM + 5.85;
+
 let startMs=0,running=false,cur=-1,prevI=-1,lastNow=0,txtFor=-1,trails=[];
 resize();
 const bz=(p,t)=>{const m=1-t,a=m*m*m,b=3*m*m*t,c=3*m*t*t,d=t*t*t;return[a*p[0][0]+b*p[1][0]+c*p[2][0]+d*p[3][0],a*p[0][1]+b*p[1][1]+c*p[2][1]+d*p[3][1]]};
